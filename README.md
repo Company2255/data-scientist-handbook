@@ -1,4 +1,4 @@
-# Data Scientist Handbook 2025
+# Data Scientist Handbook 2026
 
 **Curated Data Science resources (Free & Paid) to help data scientists learn, grow, and break into the field** 
 
@@ -70,6 +70,9 @@ Great YouTube channels with lots of free tutorials to help you learn data scienc
 ## GitHub Repos
 - [Awesome Generative AI Guide](https://github.com/aishwaryanr/awesome-generative-ai-guide): A comprehensive hub for updates on generative AI research, interview materials, notebooks, and more!
 - [Free 6-Week SQL Roadmap for Data Science & Data Analytics](https://github.com/andresvourakis/free-6-week-sql-roadmap-data-science): Roadmap to guide you through mastering SQL for Data Science in just 6 weeks.
+- [Data Science for Beginners (Microsoft)](https://github.com/microsoft/Data-Science-For-Beginners): A free 10-week, 20-lesson curriculum covering data science fundamentals, created and maintained by Microsoft.
+- [Machine Learning Zoomcamp](https://github.com/DataTalksClub/machine-learning-zoomcamp): A free 4-month course covering ML engineering fundamentals with hands-on projects and practical implementations.
+- [Awesome Data Science](https://github.com/academic/awesome-datascience): A curated list of data science resources, tutorials, tools, and open-source projects to help you learn and grow.
 
 # 💼 Breaking into the Job Market
 
